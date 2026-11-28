@@ -3,9 +3,10 @@
 
 <div align="center">
 
-<img src="./banner-github-thalyta-v3.png" width="100%" alt="Banner lilás da Thalyta com flores e código"/>
+<img src="https://id-preview--8d31649e-7d86-4df3-80cd-fb9d4df4459d.lovable.app/__l5e/assets-v1/b3e8f4cb-8c52-47db-8fe2-570c30311602/banner-github-thalyta-v3.png" width="100%" alt="Banner lilás da Thalyta com flores e código"/>
 
 </div>
+
 
 
 <br/>
